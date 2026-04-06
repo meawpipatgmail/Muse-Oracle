@@ -1,0 +1,22 @@
+# Oracle Brain Structure
+ψ/active/
+ψ/memory/logs/
+ψ/learn/**/origin
+.awaken-state.json
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+.env
+.env.local
